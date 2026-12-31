@@ -1,0 +1,3 @@
+interface:
+  display_name: Service Contract
+  short_description: Проверка совместимости API и событий при выкладке

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Service Design"
+  short_description: "Границы сервиса и первый сценарий MVP"

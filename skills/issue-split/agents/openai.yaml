@@ -1,0 +1,3 @@
+interface:
+  display_name: "Issue Split"
+  short_description: "Разбивка фичи на проверяемые задачи GitHub"

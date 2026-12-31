@@ -1,0 +1,3 @@
+interface:
+  display_name: Failure Review
+  short_description: Проверка повторов и частичных отказов сервиса

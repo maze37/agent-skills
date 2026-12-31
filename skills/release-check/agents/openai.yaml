@@ -1,0 +1,3 @@
+interface:
+  display_name: "Release Check"
+  short_description: "Готовность к выпуску и проверка после выкладки"

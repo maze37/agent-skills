@@ -1,0 +1,3 @@
+interface:
+  display_name: "DB Rollout"
+  short_description: "Переход между версиями схемы и откат"

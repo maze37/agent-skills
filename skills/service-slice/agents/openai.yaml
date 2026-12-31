@@ -1,0 +1,3 @@
+interface:
+  display_name: "Service Slice"
+  short_description: "Первая рабочая операция с тестом на C# или Go"

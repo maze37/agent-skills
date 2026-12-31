@@ -1,0 +1,3 @@
+interface:
+  display_name: "CI Triage"
+  short_description: "Диагностика падений GitHub Actions"

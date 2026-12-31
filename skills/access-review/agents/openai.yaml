@@ -1,0 +1,3 @@
+interface:
+  display_name: "Access Review"
+  short_description: "Права на ресурсы и изоляция данных организаций"

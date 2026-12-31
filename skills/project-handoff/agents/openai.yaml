@@ -1,0 +1,3 @@
+interface:
+  display_name: "Project Handoff"
+  short_description: "Передача задачи между сессиями и агентами"
